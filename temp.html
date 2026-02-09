@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>MapLibre Popup Scroll Fix</title>
+<link href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" rel="stylesheet" />
+<style>
+  #map {
+    width: 100%;
+    height: 100vh;
+  }
+  .custom-close {
+    position: absolute;
+    top: 6px;
+    right: 8px;
+    cursor: pointer;
+    font-size: 18px;
+  }
+</style>
+</head>
+
+<body>
+
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Odio magni ipsam dolor aspernatur consequuntur officia fuga mollitia reiciendis perspiciatis eos quae tempore aliquam impedit, voluptate autem debitis soluta rem quaerat?
+Impedit, cupiditate! Eos, fugit! Expedita eveniet, voluptatem deleniti maiores natus dolores sit eaque dicta dolorum nihil molestias explicabo tenetur harum vel a nobis incidunt nam? Quos ipsa optio adipisci pariatur.
+Possimus, magni! Amet iure temporibus assumenda rem quasi repudiandae ab tempora doloribus aperiam ipsam eius, in laborum eligendi eos voluptates iste unde voluptas excepturi doloremque perspiciatis animi quae? Molestiae, doloremque!
+Repellendus, nostrum nam! Cumque sint, totam aliquam atque excepturi perspiciatis voluptas dolore eum reprehenderit ratione, nam omnis voluptatum explicabo expedita necessitatibus quidem blanditiis esse veritatis beatae dolores. Exercitationem, ipsam doloribus.
+Iste, ut perspiciatis! Tempore tempora eveniet id! Deserunt quaerat ea tenetur molestiae molestias suscipit rerum fugit recusandae nulla voluptate et dignissimos ab dolorem culpa eos, corrupti mollitia cupiditate ipsum veniam.
+Dicta neque fuga quibusdam itaque doloremque magnam vero numquam nobis libero dolorum. Est aliquid, corrupti obcaecati repellendus voluptatem quas quam labore impedit libero eligendi molestias mollitia natus! Quibusdam, dolores quas!
+Consequuntur earum sed ullam provident hic nesciunt veritatis iusto nam blanditiis recusandae possimus culpa nisi assumenda nostrum enim temporibus, explicabo tempora corporis molestias harum, repellendus doloremque aperiam. Voluptatibus, suscipit corrupti.
+Exercitationem, tenetur? Aliquid sit, minus necessitatibus ipsa neque laborum adipisci autem sapiente eos obcaecati nihil at ex iste culpa pariatur quis, sunt saepe! Alias voluptatem voluptatum fugiat, assumenda doloremque labore!
+Quae ipsa eaque asperiores laboriosam inventore fugiat ipsum nihil eum? Sit voluptas debitis enim quidem, reprehenderit explicabo harum, corrupti nisi perspiciatis, ipsum praesentium cupiditate laudantium. Tempora ad blanditiis mollitia facilis.
+Assumenda asperiores rem ipsum dicta perspiciatis, dolore repudiandae ea numquam cumque tempora perferendis cum reprehenderit laborum excepturi dolores voluptatibus in laboriosam? Accusamus maxime quasi rerum blanditiis atque reiciendis tempora explicabo.
+Exercitationem quidem laborum numquam ab! Aliquid magni, non, ipsum ipsa accusantium animi natus facilis sunt dolorem, suscipit nam hic. Perspiciatis ut quasi pariatur vitae veniam voluptates eos consequatur voluptatum commodi.
+Ab, facere mollitia provident tempora modi corporis necessitatibus ea placeat asperiores optio vel perspiciatis tenetur? Exercitationem nam provident, tempora consequuntur voluptatum, labore molestiae minima itaque architecto dignissimos neque. Saepe, deserunt?
+Veritatis, quas quod sapiente vitae nulla fugiat asperiores voluptate qui ipsa soluta dicta ab quasi quaerat mollitia architecto eligendi nihil optio numquam, aliquam odit, amet et? Suscipit natus quas quia?
+Libero hic voluptatem temporibus. Rerum sit vero iusto perferendis dolores error, rem repudiandae sapiente iure, minima sunt, inventore dicta animi velit omnis quo ipsam necessitatibus officia accusamus. Perspiciatis, laboriosam est.
+Similique, odit ullam molestiae obcaecati ratione voluptatem! Asperiores quisquam dolor eos quidem. Laborum maxime ut inventore sint molestias adipisci vero, quae nobis placeat provident reiciendis voluptas. Reprehenderit voluptate eos magnam.
+Delectus molestiae dolor, asperiores atque est veritatis iure repellendus quisquam quidem repudiandae. Aliquam, ipsum rerum maxime optio quam maiores ex eius eveniet, tempora ad excepturi suscipit consectetur unde iure qui?
+Reprehenderit omnis facilis debitis, accusantium incidunt dolorum veritatis ducimus temporibus officiis accusamus magni possimus fuga odio similique, quaerat voluptate? Ipsa exercitationem architecto eligendi ea perferendis autem alias laboriosam obcaecati ratione.
+Sequi ratione tenetur incidunt deleniti. Ut reprehenderit possimus nihil, suscipit doloremque maxime obcaecati voluptatum quidem asperiores officiis nesciunt dicta aspernatur nostrum odio illo reiciendis. Saepe ea vero pariatur. Totam, aspernatur!
+Omnis fugiat incidunt cupiditate magnam minus iste cum minima, nesciunt dignissimos praesentium veritatis temporibus iure eius. Modi, quaerat officia sit nam rem animi praesentium illum vel nemo sunt culpa. Voluptatum!
+Mollitia numquam saepe harum dicta obcaecati explicabo reiciendis iste, corrupti ratione ipsam minus hic vitae alias aperiam error! Dicta voluptas voluptatum ad illum voluptatibus alias facere veritatis, unde porro pariatur.
+Totam at a inventore quos magni voluptatem, praesentium odit veniam nostrum nisi incidunt similique numquam, ut temporibus animi soluta sequi nobis blanditiis fugiat possimus voluptatibus sit placeat ab delectus. Labore.
+Debitis, dolorum cumque? Dolorum ratione veniam sit voluptatem omnis odio vero culpa sequi esse, eaque qui commodi, aliquid soluta, eum maiores temporibus excepturi nemo alias animi asperiores architecto itaque aut!
+Voluptas vero iste itaque repellendus sit blanditiis iure similique soluta fugiat, nemo, odio consequuntur nulla eum veritatis. Deleniti consectetur animi ipsa iusto voluptates aperiam ab? Accusantium delectus similique optio error.
+Omnis explicabo adipisci quod impedit perspiciatis commodi eum laboriosam facilis! Dicta, vel officiis? Beatae excepturi, nobis eveniet animi nam doloribus iusto dolorem repellendus eaque nemo molestiae, optio totam officia saepe?
+Accusantium sequi numquam esse fuga suscipit quod necessitatibus quia consequatur aperiam enim magnam exercitationem doloribus possimus accusamus asperiores animi, beatae assumenda architecto maiores voluptatibus sunt modi consequuntur. Recusandae, distinctio repellendus!
+Ratione quasi maxime adipisci magni magnam. Fuga eius inventore hic dolore ea molestias dolorum obcaecati ratione reprehenderit est molestiae, id, dolor corrupti ipsam consequatur? Quisquam nemo cupiditate culpa similique accusantium.
+Libero veritatis nulla optio quos ad autem et repellendus maxime! Labore saepe exercitationem architecto neque in quibusdam dolores cupiditate aliquid odio eos, delectus rerum explicabo repellat eaque earum consectetur laborum.
+Doloremque quidem magni dolor esse, aliquid iure id eveniet laborum perspiciatis quo quod eius accusamus magnam, atque minus adipisci, maxime similique. Beatae nisi dolorem nemo quibusdam earum consequuntur ipsa! Hic.
+Quod nesciunt necessitatibus inventore suscipit quaerat harum at omnis, molestias, laborum unde impedit blanditiis velit, hic laudantium! In hic, sed maiores facere ex, ut tempora mollitia nemo eum consectetur illum.
+Hic unde adipisci amet? Accusantium, exercitationem. Tenetur nobis quas quae nihil doloribus minus? Quasi neque ullam perferendis sit excepturi recusandae facere quae totam eveniet, corporis inventore sapiente aliquam. Necessitatibus, minima.
+Maxime obcaecati excepturi neque sapiente. Aperiam, a eos minus veritatis veniam sunt, facilis culpa quisquam fugit maiores quis, nobis ut labore. Totam suscipit, quae amet quam iure ea possimus est!
+Molestias accusantium assumenda porro sunt vel modi autem qui eaque cupiditate, error distinctio dolore voluptatibus doloremque, quas quibusdam laborum saepe aspernatur odit omnis dolorem, consequatur tempora voluptas. Maxime, veritatis obcaecati.
+Suscipit odio aliquam, quisquam iure at illo? Libero numquam enim, asperiores ipsa corporis earum at vel harum facilis, a, provident nulla facere minus? Exercitationem et quod corrupti alias, ducimus aspernatur!
+Iste sapiente pariatur atque quibusdam fuga quisquam aut autem culpa neque vel impedit, corporis labore ipsum in iure officiis deserunt odit ad alias necessitatibus dolorem ea nisi ut? Eius, vero.
+Debitis pariatur, aperiam esse architecto tempore omnis voluptatum quasi aliquid vero, commodi cupiditate, reprehenderit iusto dolorum fugit earum voluptate amet excepturi libero ut quo assumenda corporis? Voluptatum suscipit repellat sequi.
+Suscipit error sint quae quidem voluptatibus magnam, nemo itaque ut aspernatur sit esse, sunt ipsa a soluta. Nobis ex libero voluptatibus quae, quaerat accusamus, quo vero maiores totam, autem ab!
+Quod officia eveniet esse voluptates ex rerum, cupiditate, beatae officiis natus, non voluptatem vitae voluptas quia. Eum error maxime, earum dicta non quis dolorem explicabo architecto aliquam enim laboriosam. Suscipit.
+Nemo tempora ipsa doloremque laboriosam consectetur reiciendis dolor a blanditiis vero? Iure neque id provident commodi, optio architecto maiores, quas alias expedita soluta suscipit laudantium possimus repellendus! Aut, corporis neque!
+Labore, molestias. Reprehenderit ipsa eius itaque sit possimus quod praesentium eum ullam perspiciatis inventore? Quas animi doloremque similique aliquid porro tempora assumenda quis minima, nostrum, saepe, ratione aliquam eius qui.
+Nobis quas est minus facere. Accusamus placeat esse, aut inventore consequatur id magni consectetur, perferendis eveniet molestias quia deleniti quos similique earum. Error, ut quia doloremque repellendus facilis eos dolores.
+Labore accusantium nesciunt sequi, necessitatibus quis veniam molestias incidunt adipisci ut quod fuga a quas pariatur. Accusamus repellat, quo, sed aperiam impedit inventore consequatur, atque soluta dolorem optio sunt fugiat!
+Unde laborum minus perferendis repudiandae aut natus iusto corrupti? Recusandae quam aliquam unde ea temporibus voluptate repellat doloribus quis debitis repudiandae natus sed adipisci minus facilis, ut voluptatem non velit?
+Voluptatibus amet, magnam eos nesciunt recusandae alias deserunt aut corporis debitis possimus magni consequuntur quasi! In debitis ratione architecto est possimus molestias quidem recusandae, adipisci itaque rem nemo distinctio. Corporis!
+Vel, dicta? Totam quaerat, magni non, nobis, numquam quibusdam unde aliquam maiores eaque ullam qui excepturi dolor ad quos eius eligendi hic mollitia quisquam fugiat? Alias nobis corporis deleniti voluptas!
+Consectetur odio illo molestiae quod velit dolor in sit eaque voluptas cumque quae ipsa blanditiis qui laboriosam perspiciatis voluptates tempora fuga omnis harum recusandae ducimus expedita, quisquam veniam minima. Fugit.
+Omnis, laboriosam eligendi? Minima architecto facilis incidunt deleniti doloribus odio laboriosam molestiae laudantium numquam placeat quae praesentium ut corporis eligendi assumenda, veritatis sit cumque recusandae! Nobis et qui non numquam?
+Eius fuga quidem accusamus optio soluta nobis voluptatum cum dolores, molestiae officia doloremque expedita qui, eaque veritatis asperiores facere sunt! Illum eius explicabo laboriosam doloremque, tempore minima ducimus molestiae ab.
+Dolore corrupti, non fugit illo accusamus omnis minima laboriosam similique magni cupiditate enim sed doloremque odio earum laudantium sit sequi mollitia impedit neque aut libero, distinctio excepturi voluptatibus error. Sapiente?
+Quisquam corrupti soluta architecto rem. Laboriosam eligendi tempore commodi, accusamus doloremque dolore beatae praesentium nulla odio eum esse repellendus ullam similique blanditiis excepturi unde magni aliquid itaque pariatur illum. Cupiditate.
+Obcaecati error, eum itaque aspernatur eos, illo laboriosam quos commodi quaerat qui quo omnis odit, dolorem fugiat porro. Hic ullam debitis eius impedit harum, accusantium provident voluptates amet mollitia itaque.</p>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/maplibre-gl@3.6.2/dist/maplibre-gl.js"></script>
+<script>
+const map = new maplibregl.Map({
+  container: 'map',
+  style: 'https://demotiles.maplibre.org/style.json',
+  center: [78.9629, 20.5937],
+  zoom: 4
+});
+
+map.on('load', () => {
+
+  new maplibregl.Marker()
+    .setLngLat([78.9629, 20.5937])
+    .addTo(map);
+
+  const popup = new maplibregl.Popup({
+    closeButton: true,  
+    closeOnClick: false
+  })
+  .setLngLat([78.9629, 20.5937])
+  .setHTML(`lorem`)
+  .addTo(map);
+});
+</script>
+
+</body>
+</html> 
